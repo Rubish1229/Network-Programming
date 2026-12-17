@@ -16,6 +16,6 @@ public class GuessFromStream {
             throw new RuntimeException(e);
         }
 
-
+        System.out.println("closing");
     }
 }
